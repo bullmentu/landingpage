@@ -72,14 +72,18 @@ li {
  .placeholder {
     display: flex;
     margin-bottom: 100px;
-    padding: 60px;
+    
     
     margin-left: 10px;
     margin-right: 150px;
 
     background-color: rgb(158, 158, 158);
     
-    
+    height: 200px;
+ }
+
+ .placeholder .img {
+    height: 500px;
  }
 
  .signup2 button {
